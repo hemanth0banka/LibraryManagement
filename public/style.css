@@ -1,0 +1,93 @@
+body {
+  background-color : lightgray;
+  display: flex;
+  flex-direction : column;
+  font-family :Arial, Helvetica, sans-serif
+}
+
+h1{
+  align-self : center;
+  font-family :Georgia
+}
+
+form{
+  margin : 30px;
+  align-self : center;
+}
+
+form > button {
+  background-color: rgb(78, 163, 255);
+  border : none;
+  border-radius : 10px;
+  padding : 10px;
+  margin-left : 10px;
+  color : white;
+}
+
+form > input[type = text]
+{
+  background-color : transparent;
+  border-bottom-color : gray;
+  border-top-color : transparent;
+  border-left-color : transparent;
+  border-right-color : transparent;
+  padding : 10px;
+}
+
+.active {
+  display : flex;
+  overflow: auto ;
+  scrollbar-color: lightgray transparent;
+  gap : 25px;
+}
+
+.active > li{
+  display : flex;
+  flex-direction : column;
+  background-color : rgb(255, 255, 255);
+  border-radius : 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  padding: 40px;
+  margin-bottom : 1px;
+  min-width : 25%;
+}
+.active > li > button
+{
+  margin-top : 30px;
+  background-color: rgb(78, 163, 255);
+  border : none;
+  border-radius : 10px;
+  padding : 5px;
+  color : white;
+}
+
+.history {
+  display : flex;
+  flex-direction : column;
+  gap : 13px;
+}
+
+div{
+  display : flex;
+  flex-direction : column;
+  background-color : lightgray;
+}
+
+div > h2
+{
+  align-self : center;
+  padding-bottom : 2%;
+  padding-top : 2%;
+  font-family :Georgia;
+}
+
+.history > li{
+  border-radius: 10px;
+  display : block;
+  background-color : rgb(186, 182, 182);
+  padding-top : 3%;
+  padding-bottom : 3%;
+  padding-left : 5%;
+  margin-right : 5%;
+  margin-left : 2%;
+}
